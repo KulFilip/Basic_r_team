@@ -11,7 +11,8 @@ SCHEME=http
 ENGINE="Accuweather"
 LHOST="10.10.14.70"
 LPORT=4444
-DICT="/usr/share/wordlists/dirb/common.txt"
+DICT=/usr/share/seclists/Discovery/Web-Content/raft-medium-directories.txt
+OUT=~/enum/$DOMAIN/phase3
 # ==========================================
 
 TARGET_FILE="$HOME/.target"
